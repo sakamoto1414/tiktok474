@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<meta http-equiv="refresh" content="0;url=https://line.me/R/ti/p/@554mifwb">
+<title>LINE友だち追加</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'Hiragino Sans',sans-serif;background:#06C755;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;color:#fff}
+.c{text-align:center;max-width:340px;width:100%}
+.icon{width:80px;height:80px;background:#fff;border-radius:20px;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;box-shadow:0 4px 20px rgba(0,0,0,.15)}
+.icon svg{width:50px;height:50px}
+.sp{width:36px;height:36px;border:3px solid rgba(255,255,255,.3);border-top-color:#fff;border-radius:50%;animation:s .8s linear infinite;margin:0 auto 20px}
+@keyframes s{to{transform:rotate(360deg)}}
+.t1{font-size:18px;font-weight:700;margin-bottom:6px}
+.t2{font-size:14px;opacity:.85;margin-bottom:20px;line-height:1.5}
+.btn{display:none;width:100%;padding:16px;background:#fff;color:#06C755;font-size:17px;font-weight:700;border:none;border-radius:12px;cursor:pointer;text-decoration:none;margin-bottom:10px;box-shadow:0 4px 16px rgba(0,0,0,.12);-webkit-tap-highlight-color:transparent}
+.btn:active{transform:scale(.97)}
+.b2{display:none;width:100%;padding:14px;background:rgba(255,255,255,.2);color:#fff;font-size:15px;font-weight:600;border:2px solid rgba(255,255,255,.5);border-radius:12px;cursor:pointer;text-decoration:none;margin-bottom:10px;-webkit-tap-highlight-color:transparent}
+.b3{display:none;width:100%;padding:12px;background:transparent;color:#fff;font-size:13px;border:1px solid rgba(255,255,255,.4);border-radius:10px;cursor:pointer;margin-bottom:10px;-webkit-tap-highlight-color:transparent}
+.qr-box{display:none;background:#fff;border-radius:16px;padding:20px;margin:16px auto;max-width:220px}
+.qr-box img{width:100%;border-radius:8px}
+.qr-label{color:#333;font-size:13px;margin-top:10px;font-weight:600}
+.help{display:none;font-size:12px;opacity:.7;margin-top:12px;line-height:1.6}
+.show{display:block!important}
+</style>
+</head>
+<body>
+<div class="c">
+  <div class="icon">
+    <svg viewBox="0 0 24 24" fill="#06C755"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63h2.386c.349 0 .63.285.63.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.281.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+  </div>
+
+  <div id="loading">
+    <div class="sp"></div>
+    <p class="t1">LINEを起動しています...</p>
+    <p class="t2" id="st">自動で開かない場合は下のボタンをタップ</p>
+  </div>
+
+  <a id="b1" class="btn" href="https://line.me/R/ti/p/@554mifwb">▶ LINEで友だち追加する</a>
+  <a id="b2" class="b2" href="line://ti/p/@554mifwb">LINEアプリで直接開く</a>
+  <a id="b3" class="b2" href="https://line.me/R/ti/p/@554mifwb" target="_blank" rel="noopener">外部ブラウザで開く</a>
+
+  <div id="qrBox" class="qr-box">
+    <img src="https://qr-official.line.me/sid/M/554mifwb.png" alt="LINE QR" onerror="this.parentElement.style.display='none'">
+    <p class="qr-label">スクショ → LINEで読み取り</p>
+  </div>
+
+  <button id="b4" class="b3" onclick="copyID()">ID「@554mifwb」をコピー</button>
+  <p id="help" class="help">
+    LINEアプリ → ホーム → 友だち追加 →<br>ID検索 →「@554mifwb」で検索
+  </p>
+</div>
+
+<iframe id="hf" style="display:none"></iframe>
+
+<script>
+(function(){
+var U='https://line.me/R/ti/p/@554mifwb';
+var S='line://ti/p/@554mifwb';
+var ID='@554mifwb';
+var ua=navigator.userAgent.toLowerCase();
+var iOS=/iphone|ipad|ipod/.test(ua);
+var and=/android/.test(ua);
+var ok=false;
+
+function leave(){ok=true}
+document.addEventListener('visibilitychange',function(){if(document.hidden)leave()});
+window.addEventListener('pagehide',leave);
+window.addEventListener('blur',function(){setTimeout(leave,200)});
+
+function show(){
+  if(ok)return;
+  document.getElementById('loading').style.display='none';
+  ['b1','b2','b3','b4','help','qrBox'].forEach(function(id){
+    var el=document.getElementById(id);
+    if(el)el.classList.add('show');
+  });
+}
+
+if(and){
+  setTimeout(function(){
+    if(ok)return;
+    window.location.href='intent://ti/p/'+ID+'#Intent;scheme=line;package=jp.naver.line.android;S.browser_fallback_url='+encodeURIComponent(U)+';end';
+  },300);
+  setTimeout(function(){
+    if(ok)return;
+    try{document.getElementById('hf').src=S}catch(e){}
+  },1500);
+  setTimeout(function(){
+    if(ok)return;
+    window.location.href=S;
+  },2500);
+  setTimeout(show,3500);
+}
+else if(iOS){
+  setTimeout(function(){
+    if(ok)return;
+    try{document.getElementById('hf').src=S}catch(e){}
+  },300);
+  setTimeout(function(){
+    if(ok)return;
+    var a=document.createElement('a');a.href=U;a.style.display='none';
+    document.body.appendChild(a);a.click();
+    setTimeout(function(){document.body.removeChild(a)},100);
+  },1200);
+  setTimeout(function(){
+    if(ok)return;
+    window.location.href=S;
+  },2200);
+  setTimeout(function(){
+    if(ok)return;
+    window.location.href=U;
+  },3200);
+  setTimeout(function(){
+    if(ok)return;
+    try{window.open(U,'_blank')}catch(e){}
+  },4200);
+  setTimeout(show,5000);
+}
+else{
+  setTimeout(function(){window.location.href=U},300);
+  setTimeout(show,2500);
+}
+
+window.copyID=function(){
+  var b=document.getElementById('b4');
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(ID).then(function(){
+      b.textContent='✓ コピー完了！LINEで検索してね';
+    }).catch(fb);
+  }else{fb()}
+  function fb(){
+    var t=document.createElement('textarea');t.value=ID;
+    t.style.cssText='position:fixed;left:-9999px';
+    document.body.appendChild(t);t.select();
+    try{document.execCommand('copy');b.textContent='✓ コピー完了！'}catch(e){
+      b.textContent='ID: '+ID+'（長押しでコピー）';
+    }
+    document.body.removeChild(t);
+  }
+};
+})();
+</script>
+</body>
+</html>
